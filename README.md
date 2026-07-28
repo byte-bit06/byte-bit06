@@ -41,6 +41,9 @@ I bridge the gap between high-level artificial intelligence and bare-metal syste
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+<br>
+
 *LLM Operations / RAG Frameworks (pgvector) / Autonomous Voice Agents / React*
 </details>
 
@@ -52,31 +55,13 @@ I bridge the gap between high-level artificial intelligence and bare-metal syste
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+<br>
+
 *STM32 / ESP32 / MIPS Assembly / Firmware Development / Digital Filtering*
 </details>
 
 ---
-
-### 📂 Featured Architecture
-
-| Project / Role | Description | Domain |
-| :--- | :--- | :--- |
-| **[Ovie Health AI Voice Platform]()** | Engineered a HIPAA-compliant Node.js scheduling platform allowing AI voice agents to autonomously book appointments across 6 major clinic systems. Built a hybrid `pgvector`/BM25 search engine for zero-hallucination knowledge retrieval mid-call. | `TS / Node / pgvector` |
-| **[CUDA-Accelerated Flash Attention]()** | Engineered a Causal Flash Attention inference engine from scratch in C++/CUDA. Architected IO-aware tiled Shared Memory (SRAM) blocks to bypass $O(N^2)$ global memory bottlenecks. Implemented custom parallel primitives to prevent hardware overflow. | `CUDA / C++ / LLM` |
-| **[Hammond Institute Systems]()** | Developed a distributed multi-user SMS architecture syncing an Android relay with a Python server (Firebase/Supabase). Built a React/TSX real-time dashboard integrated with a SQL-backed RAG search engine for operational queries. | `React / Python / RAG` |
-| **[Warman Autonomous Robotics]()** | *Placed 15th out of 400.* Built a fully untethered C++ state machine and navigation system on an Arduino Mega. Optimized memory management by replacing dynamic allocation with pre-allocated static circular buffers, eliminating heap fragmentation. | `C++ / Embedded` |
-| **[MDN Recruitment Portal]()** | Architected a serverless recruitment backend on Cloudflare Workers utilizing edge computing to eliminate cold starts. Engineered resilient edge REST APIs to seamlessly route, validate, and ingest full applicant profiles without downtime. | `Serverless / Web` |
-
----
-
-### 📊 Live GitHub Metrics
-
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
-
-</div>
 
 <div align="center">
   <i>"Optimizing systems, from codebases to court coverage."</i>
